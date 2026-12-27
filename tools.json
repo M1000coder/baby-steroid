@@ -1,0 +1,214 @@
+[
+ {
+  "name": "Milk per feed",
+  "unit": "ml/feed",
+  "fields": [
+   {
+    "label": "Baby weight (kg)",
+    "default": 5.2
+   },
+   {
+    "label": "Target milk (ml/kg/day)",
+    "default": 150.0
+   },
+   {
+    "label": "Feeds per day",
+    "default": 8.0
+   }
+  ],
+  "expr": "a*b/c"
+ },
+ {
+  "name": "Daily milk total",
+  "unit": "ml/day",
+  "fields": [
+   {
+    "label": "Milk per feed (ml)",
+    "default": 98.0
+   },
+   {
+    "label": "Feeds per day",
+    "default": 8.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Formula tins per month",
+  "unit": "tins/month",
+  "fields": [
+   {
+    "label": "Daily milk (ml)",
+    "default": 780.0
+   },
+   {
+    "label": "Days",
+    "default": 30.0
+   },
+   {
+    "label": "Powder per 100ml (g)",
+    "default": 13.0
+   },
+   {
+    "label": "Tin size (g)",
+    "default": 800.0
+   }
+  ],
+  "expr": "a*b*c/100/d"
+ },
+ {
+  "name": "Nappy cost per month",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Nappies per day",
+    "default": 8.0
+   },
+   {
+    "label": "Price per nappy (\u20ac)",
+    "default": 0.28
+   },
+   {
+    "label": "Days",
+    "default": 30.0
+   }
+  ],
+  "expr": "a*b*c"
+ },
+ {
+  "name": "Wipes packs per month",
+  "unit": "packs/month",
+  "fields": [
+   {
+    "label": "Wipes per day",
+    "default": 14.0
+   },
+   {
+    "label": "Days",
+    "default": 30.0
+   },
+   {
+    "label": "Wipes per pack",
+    "default": 72.0
+   }
+  ],
+  "expr": "a*b/c"
+ },
+ {
+  "name": "Total sleep in 24h",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Night sleep (h)",
+    "default": 10.5
+   },
+   {
+    "label": "Naps total (h)",
+    "default": 3.5
+   }
+  ],
+  "expr": "a+b"
+ },
+ {
+  "name": "Awake time per day",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Hours in day",
+    "default": 24.0
+   },
+   {
+    "label": "Total sleep (h)",
+    "default": 14.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Weight gain per day",
+  "unit": "g/day",
+  "fields": [
+   {
+    "label": "Weight now (g)",
+    "default": 5600.0
+   },
+   {
+    "label": "Weight before (g)",
+    "default": 5200.0
+   },
+   {
+    "label": "Days between",
+    "default": 14.0
+   }
+  ],
+  "expr": "(a-b)/c"
+ },
+ {
+  "name": "Average feed interval",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Hours in day",
+    "default": 24.0
+   },
+   {
+    "label": "Feeds per day",
+    "default": 8.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Childcare cost per month",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Days per week",
+    "default": 4.0
+   },
+   {
+    "label": "Price per day (\u20ac)",
+    "default": 55.0
+   },
+   {
+    "label": "Weeks per month",
+    "default": 4.33
+   }
+  ],
+  "expr": "a*b*c"
+ },
+ {
+  "name": "First-year budget",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Monthly essentials (\u20ac)",
+    "default": 260.0
+   },
+   {
+    "label": "Months",
+    "default": 12.0
+   },
+   {
+    "label": "One-off gear (\u20ac)",
+    "default": 650.0
+   }
+  ],
+  "expr": "a*b+c"
+ },
+ {
+  "name": "Room temperature gap",
+  "unit": "\u00b0C from target",
+  "fields": [
+   {
+    "label": "Room temp (\u00b0C)",
+    "default": 21.0
+   },
+   {
+    "label": "Target temp (\u00b0C)",
+    "default": 18.5
+   }
+  ],
+  "expr": "a-b"
+ }
+]
